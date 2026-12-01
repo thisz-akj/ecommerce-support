@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "storefront", "url": "http://127.0.0.1:3001", "port": 3001 }
+  ]
+}
