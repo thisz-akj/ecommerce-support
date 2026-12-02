@@ -2,6 +2,20 @@
 
 A standalone outdoor gear storefront and customer support assistant. Next.js handles the storefront, chat interface, and staff dashboard. Python owns chat orchestration, order access, and exchange rules.
 
+## Website preview
+
+### Storefront
+
+![Field & Trail homepage with featured outdoor gear](docs/screenshots/home.jpg)
+
+### Product catalog
+
+![Field & Trail catalog with category filters and gear cards](docs/screenshots/shop.jpg)
+
+### Field Desk shopping assistant
+
+![Field Desk finds an Everyday Runner in US 10 within the shopper’s budget](docs/screenshots/field-desk.jpg)
+
 ## Run locally
 
 Start the API from the project root with Python 3.12.
